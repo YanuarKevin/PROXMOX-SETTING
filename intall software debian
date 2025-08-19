@@ -1,0 +1,7 @@
+1. su -      # jadikan super user
+2. cd /home/kevin/Downloads      # masuk direktori
+3. apt install ./teamviewer_15.68.5_amd64.deb      # install
+4. systemctl enable teamviewerd      # membuat servis auto on
+5. systemctl start teamviewerd      # menjalankan servis
+6. ystemctl status teamviewerd      # cek servis jalan
+
