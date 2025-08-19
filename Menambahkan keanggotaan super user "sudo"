@@ -1,0 +1,4 @@
+1. su -    # login super user
+2. usermod -aG sudo kevin     # tambah ke grup sudo
+3. exit      # keluar dari root
+4. sudo whoami      # cek kepemilikan sudo
