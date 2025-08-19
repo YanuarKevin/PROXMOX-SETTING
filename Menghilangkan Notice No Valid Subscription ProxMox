@@ -1,0 +1,22 @@
+1. Ubah ke direktori kerja
+  cd /usr/share/javascript/proxmox-widget-toolkit
+
+2. Buat cadangan
+  cp proxmoxlib.js proxmoxlib.js.bak
+
+3. Edit filenya
+  nano proxmoxlib.js
+
+4. Temukan kode berikut
+  (Gunakan ctrl+w di nano dan cari “No valid subscription”)
+  title: gettext('No valid subscription'),
+
+5. Ganti “Ext.Msg.show” dengan “void”
+  void({ //Ext.Msg.show({
+    title: gettext('No valid subscription'),
+
+6. Kemudian restart pveproxy service dengan perintah :
+  systemctl restart pveproxy.service
+
+7. Mulai ulang layanan web Proxmox (pastikan juga untuk menghapus cache browser Anda,
+  tergantung pada browser Anda mungkin perlu membuka tab baru atau memulai ulang browser)
